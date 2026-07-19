@@ -1,0 +1,27 @@
+.box{
+    border:  50px solid red;
+    background-color: aqua;
+    text-align: center;
+    margin: 200px;
+    width: 400px;
+    box-shadow: 20px 50px 10px gray;
+    background-image: url(1.jpeg);
+    border-top: 50px solid navajowhite;
+    border-left:  50px  solid black;
+    border-right: 50px solid black;
+    
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+}
